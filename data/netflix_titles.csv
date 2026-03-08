@@ -1,0 +1,51 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,The Irishman,Martin Scorsese,Robert De Niro,United States,December 1 2019,2019,R,209 min,"Crime, Drama",A mob hitman recalls his possible involvement with the slaying of Jimmy Hoffa.
+s2,TV Show,Stranger Things,The Duffer Brothers,Millie Bobby Brown,United States,July 15 2016,2016,TV-14,4 Seasons,"Horror, Sci-Fi, Thriller",When a young boy vanishes a small town uncovers a mystery involving secret experiments.
+s3,Movie,The Dark Knight,Christopher Nolan,Christian Bale,United States,June 1 2020,2008,PG-13,152 min,"Action, Crime, Drama",Batman must accept one of the greatest psychological tests to fight injustice.
+s4,Movie,Inception,Christopher Nolan,Leonardo DiCaprio,United States,January 1 2021,2010,PG-13,148 min,"Action, Sci-Fi, Thriller",A thief who steals corporate secrets through dream-sharing technology.
+s5,TV Show,Breaking Bad,Vince Gilligan,Bryan Cranston,United States,February 15 2020,2008,TV-MA,5 Seasons,"Crime, Drama, Thriller",A chemistry teacher turned meth producer partners with a former student.
+s6,Movie,Parasite,Bong Joon Ho,Song Kang-ho,South Korea,April 8 2020,2019,R,132 min,"Comedy, Drama, Thriller",Greed and class discrimination threaten the newly formed symbiotic relationship.
+s7,Movie,The Godfather,Francis Ford Coppola,Marlon Brando,United States,March 10 2021,1972,R,175 min,"Crime, Drama",The aging patriarch of an organized crime dynasty transfers control to his son.
+s8,TV Show,Money Heist,Álex Pina,Álvaro Morte,Spain,May 20 2017,2017,TV-MA,5 Seasons,"Action, Crime, Thriller",Eight thieves take hostages and lock themselves in the Royal Mint of Spain.
+s9,Movie,Pulp Fiction,Quentin Tarantino,John Travolta,United States,August 5 2020,1994,R,154 min,"Crime, Drama",The lives of two mob hitmen a boxer and a pair of diner bandits intertwine.
+s10,Movie,Forrest Gump,Robert Zemeckis,Tom Hanks,United States,November 12 2019,1994,PG-13,142 min,"Drama, Romance",The presidencies of Kennedy and Johnson unfold through the perspective of an Alabama man.
+s11,TV Show,The Crown,Peter Morgan,Claire Foy,United Kingdom,November 4 2016,2016,TV-MA,6 Seasons,"Drama, History",Follows the political rivalries and romance of Queen Elizabeth II's reign.
+s12,Movie,Interstellar,Christopher Nolan,Matthew McConaughey,United States,June 15 2021,2014,PG-13,169 min,"Adventure, Drama, Sci-Fi",A team of explorers travel through a wormhole in space.
+s13,Movie,The Shawshank Redemption,Frank Darabont,Tim Robbins,United States,September 1 2020,1994,R,142 min,Drama,Two imprisoned men bond over years finding solace and redemption.
+s14,TV Show,Narcos,Chris Brancato,Wagner Moura,Colombia,August 28 2015,2015,TV-MA,3 Seasons,"Biography, Crime, Drama",A chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar.
+s15,Movie,Avengers Endgame,Russo Brothers,Robert Downey Jr.,United States,July 30 2021,2019,PG-13,181 min,"Action, Adventure, Sci-Fi",The Avengers assemble once more to reverse Thanos actions.
+s16,Movie,Joker,Todd Phillips,Joaquin Phoenix,United States,January 15 2020,2019,R,122 min,"Crime, Drama, Thriller",A mentally troubled comedian embarks on a downward spiral.
+s17,TV Show,The Witcher,Lauren Schmidt,Henry Cavill,United States,December 20 2019,2019,TV-MA,3 Seasons,"Action, Adventure, Fantasy",Geralt of Rivia a mutated monster-hunter struggles to find his place.
+s18,Movie,Titanic,James Cameron,Leonardo DiCaprio,United States,October 10 2020,1997,PG-13,194 min,"Drama, Romance",A seventeen-year-old aristocrat falls in love with a kind artist aboard the Titanic.
+s19,Movie,The Matrix,The Wachowskis,Keanu Reeves,United States,May 5 2021,1999,R,136 min,"Action, Sci-Fi",A computer hacker learns about the true nature of his reality.
+s20,TV Show,Black Mirror,Charlie Brooker,Daniel Lapaine,United Kingdom,December 4 2011,2011,TV-MA,5 Seasons,"Drama, Sci-Fi, Thriller",An anthology series exploring a twisted high-tech multiverse.
+s21,Movie,Gladiator,Ridley Scott,Russell Crowe,United States,February 20 2021,2000,R,155 min,"Action, Adventure, Drama",A former Roman General sets out to exact vengeance against the corrupt emperor.
+s22,Movie,The Lion King,Roger Allers,Matthew Broderick,United States,April 1 2020,1994,G,88 min,"Animation, Adventure, Drama",Lion prince Simba flees his kingdom after the murder of his father.
+s23,TV Show,Peaky Blinders,Steven Knight,Cillian Murphy,United Kingdom,September 12 2013,2013,TV-MA,6 Seasons,"Crime, Drama",A gangster family epic set in Birmingham England after World War I.
+s24,Movie,Schindlers List,Steven Spielberg,Liam Neeson,United States,March 25 2021,1993,R,195 min,"Biography, Drama, History",A German industrialist saves over a thousand Jewish refugees during the Holocaust.
+s25,TV Show,Game of Thrones,David Benioff,Emilia Clarke,United States,April 17 2011,2011,TV-MA,8 Seasons,"Action, Adventure, Drama",Nine noble families fight for control over the lands of Westeros.
+s26,Movie,Spider-Man No Way Home,Jon Watts,Tom Holland,United States,December 17 2021,2021,PG-13,148 min,"Action, Adventure, Sci-Fi",Spider-Mans identity is revealed and he asks Doctor Strange for help.
+s27,Movie,The Social Network,David Fincher,Jesse Eisenberg,United States,October 1 2020,2010,PG-13,120 min,"Biography, Drama",The founding of Facebook and the lawsuits that followed.
+s28,TV Show,Squid Game,Hwang Dong-hyuk,Lee Jung-jae,South Korea,September 17 2021,2021,TV-MA,1 Season,"Action, Drama, Mystery",Hundreds of cash-strapped contestants accept an invitation to compete in childrens games.
+s29,Movie,Fight Club,David Fincher,Brad Pitt,United States,November 15 2020,1999,R,139 min,Drama,An insomniac office worker forms an underground fight club.
+s30,Movie,The Silence of the Lambs,Jonathan Demme,Jodie Foster,United States,August 20 2021,1991,R,118 min,"Crime, Drama, Thriller",A young FBI cadet seeks the advice of an imprisoned cannibal killer.
+s31,TV Show,The Office,Greg Daniels,Steve Carell,United States,January 1 2020,2005,TV-14,9 Seasons,Comedy,A mockumentary on a group of office workers where the workday consists of ego clashes.
+s32,Movie,Avatar,James Cameron,Sam Worthington,United States,June 10 2021,2009,PG-13,162 min,"Action, Adventure, Fantasy",A paraplegic Marine on an alien moon becomes torn between following orders and protecting the world.
+s33,Movie,The Departed,Martin Scorsese,Leonardo DiCaprio,United States,September 5 2020,2006,R,151 min,"Crime, Drama, Thriller",An undercover cop and a mole in the police force try to identify each other.
+s34,TV Show,Friends,David Crane,Jennifer Aniston,United States,January 1 2020,1994,TV-14,10 Seasons,"Comedy, Romance",Follows the personal and professional lives of six friends living in Manhattan.
+s35,Movie,Goodfellas,Martin Scorsese,Robert De Niro,United States,July 25 2020,1990,R,146 min,"Biography, Crime, Drama",The story of Henry Hill and his life in the mob.
+s36,Movie,The Green Mile,Frank Darabont,Tom Hanks,United States,December 10 2019,1999,R,189 min,"Crime, Drama, Fantasy",The lives of guards on Death Row are affected by one of their charges.
+s37,TV Show,Sherlock,Mark Gatiss,Benedict Cumberbatch,United Kingdom,July 25 2010,2010,TV-14,4 Seasons,"Crime, Drama, Mystery",A modern update finds the famous detective and his doctor partner solving crime in 21st century London.
+s38,Movie,Saving Private Ryan,Steven Spielberg,Tom Hanks,United States,May 15 2021,1998,R,169 min,"Drama, War",Following the Normandy Landings a group of soldiers go behind enemy lines to retrieve a paratrooper.
+s39,Movie,The Prestige,Christopher Nolan,Christian Bale,United States,February 10 2021,2006,PG-13,130 min,"Drama, Mystery, Sci-Fi",Two stage magicians engage in competitive one-upmanship in an attempt to create the ultimate illusion.
+s40,TV Show,Westworld,Jonathan Nolan,Evan Rachel Wood,United States,October 2 2016,2016,TV-MA,4 Seasons,"Drama, Mystery, Sci-Fi",Set at the intersection of the near future and the reimagined past exploring a world in which every human appetite can be indulged.
+s41,Movie,Coco,Lee Unkrich,Anthony Gonzalez,United States,November 22 2017,2017,PG,105 min,"Animation, Adventure, Family",A young boy enters the Land of the Dead to find his great-great-grandfather.
+s42,Movie,Django Unchained,Quentin Tarantino,Jamie Foxx,United States,March 15 2021,2012,R,165 min,"Drama, Western",A freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.
+s43,TV Show,Dark,Baran bo Odar,Louis Hofmann,Germany,December 1 2017,2017,TV-MA,3 Seasons,"Crime, Drama, Mystery",A family saga with a supernatural twist set in a German town.
+s44,Movie,The Wolf of Wall Street,Martin Scorsese,Leonardo DiCaprio,United States,January 20 2020,2013,R,180 min,"Biography, Crime, Drama",Based on the true story of Jordan Belfort from his rise to a wealthy stock-broker.
+s45,Movie,Toy Story,John Lasseter,Tom Hanks,United States,November 22 2019,1995,G,81 min,"Animation, Adventure, Comedy",A cowboy doll is profoundly threatened when a new spaceman figure supplants him.
+s46,TV Show,Mindhunter,Joe Penhall,Jonathan Groff,United States,October 13 2017,2017,TV-MA,2 Seasons,"Crime, Drama, Thriller",Two FBI agents interview imprisoned serial killers to understand how they think.
+s47,Movie,Whiplash,Damien Chazelle,Miles Teller,United States,April 5 2021,2014,R,106 min,"Drama, Music",A promising young drummer enrolls at a music conservatory where he is mentored by a tyrannical instructor.
+s48,Movie,The Grand Budapest Hotel,Wes Anderson,Ralph Fiennes,United States,June 20 2020,2014,R,99 min,"Adventure, Comedy, Crime",A writer encounters the owner of an aging high-class hotel.
+s49,TV Show,Ozark,Bill Dubuque,Jason Bateman,United States,July 21 2017,2017,TV-MA,4 Seasons,"Crime, Drama, Thriller",A financial advisor drags his family to the Missouri Ozarks to launder money.
+s50,Movie,La La Land,Damien Chazelle,Ryan Gosling,United States,December 9 2016,2016,PG-13,128 min,"Comedy, Drama, Music",A jazz pianist falls for an aspiring actress in Los Angeles.
